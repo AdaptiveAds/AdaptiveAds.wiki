@@ -17,7 +17,7 @@ A user is an entity within the system that can log in and use the system. There 
 1.	Navigate to the ‘Users’ page, see figure 1.
 2.	Find the user you wish to edit, and click the edit button to show the edit modal.
 3.	Update the required fields
-4.	Click save.]
+4.	Click save.
 
 Note: The users password does NOT need to be entered to update the user and their will NOT be changed if left blank. 
 
@@ -32,6 +32,6 @@ Note: The users password does NOT need to be entered to update the user and thei
 2.	Enter a search value in one or more inputs on the page.
 3.	Click filter to apply the filter.
 4.	Click the ‘clear filter’ button when the filter is no longer required.
- 
+
 ## Assign
 See privileges documentation to see how to setup the user with privileges.
