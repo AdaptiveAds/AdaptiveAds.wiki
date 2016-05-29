@@ -10,10 +10,10 @@ The page editor is a dynamic editor for designing pages to be assigned to advert
 3.	Enter a title (this is the only required field)
 4.	Update appropriate fields.
 5.	Click save
- 
+
 ## Orientation
 The page editor offers the user the ability to view the page in both portrait and landscape orientations using the buttons shown in figure 3. Figure 4 and 5 show the page in portrait and landscape respectively.
- 
+
 ## Images and Video
 Images and video can be applied to the pages using the upload feature. Any media provided will be shown within the editor once the page has been saved. Figure 6 and 7 show the page editor when an image or video has been supplied.
 It is recommended that a page has either an image or video assigned not both as both cannot be displayed at the same time. If the two have been assigned, then the image will always take priority over the video.
