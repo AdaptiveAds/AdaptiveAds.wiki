@@ -33,5 +33,5 @@ The page editor offers some control over the page lifecycle (see figure 9). Pret
 •	‘New’ creates a new blank page.
 •	‘Save and Close’ saves and closes.
 
-Note: Delete does NOT remove the page from the database, rather it sets a delete flag to be removed. This is to allow the admin to recover pages if they have been deleted accidently.
+Note: Delete does NOT remove the page from the database, rather it sets a delete flag to be removed. This is to allow the admin to recover pages if they have been deleted accidentally.
 Note: Delete does NOT warn or confirm with the user to delete the selected page.
