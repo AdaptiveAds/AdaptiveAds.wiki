@@ -42,8 +42,4 @@ Note: The background must not be in use by an advert to be deleted.
 ## Assign
 To assign a page background follow these steps.
 1.	Navigate to the ‘Advert Editor’ of the advert you wish to assign a background to.
- 
-Figure 8 - Advert editor
 2.	Using the background selector choose the selected background from the dropdown menu.
- 
-Figure 9 - Background selector
